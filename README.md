@@ -38,7 +38,7 @@
 - 🌱 **Currently learning:** Advanced Backend Frameworks & System Design.
 - 👯 **Looking to collaborate on:** Innovative Open Source Projects.
 - 💬 **Ask me about:** `PHP`, `Python`, `Node.js`, and API integrations.
-- 📫 **How to reach me:** Shoot me an email at[k.raza1932000@gmail.com](mailto:k.raza1932000@gmail.com).
+- 📫 **How to reach me:** Shoot me an email at [k.raza1932000@gmail.com](mailto:k.raza1932000@gmail.com).
 
 ---
 

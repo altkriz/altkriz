@@ -130,14 +130,14 @@ const kashif = {
 
 <div align="center">
   <a href="https://github.com/altkriz">
-    <img src="https://github-readme-stats.vercel.app/api?username=altkriz&show_icons=true&count_private=true&bg_color=0d1117&title_color=ff0055&icon_color=ff0055&text_color=c9d1d9&border_color=30363d&border_radius=10" height="170" alt="GitHub Stats" />
+    <img src="https://github-stats-extended.vercel.app/api?username=altkriz&show_icons=true&count_private=true&bg_color=0d1117&title_color=ff0055&icon_color=ff0055&text_color=c9d1d9&border_color=30363d&border_radius=10" height="170" alt="GitHub Stats" />
   </a>
   <a href="https://github.com/altkriz">
     <img src="https://streak-stats.demolab.com/?user=altkriz&background=0d1117&border=30363d&stroke=30363d&ring=ff0055&fire=ff0055&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff0055&sideLabels=c9d1d9&dates=8b949e&border_radius=10" height="170" alt="GitHub Streak" />
   </a>
   <br/>
   <a href="https://github.com/altkriz">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=altkriz&layout=compact&bg_color=0d1117&title_color=ff0055&text_color=c9d1d9&border_color=30363d&border_radius=10" width="46%" alt="Top Languages" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=altkriz&layout=compact&bg_color=0d1117&title_color=ff0055&text_color=c9d1d9&border_color=30363d&border_radius=10" width="46%" alt="Top Languages" />
   </a>
 </div>
 
@@ -148,19 +148,15 @@ const kashif = {
   <br/>
   <div align="center">
     <a href="https://github.com/altkriz">
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=altkriz&bg_color=0d1117&color=c9d1d9&line=ff0055&point=ffffff&area=true&area_color=ff0055&border_color=30363d&custom_title=Kashif's%20Contribution%20Activity" alt="Activity Graph" width="100%" />
+      <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=altkriz&bg_color=0d1117&color=c9d1d9&line=ff0055&point=ffffff&area=true&area_color=ff0055&border_color=30363d&custom_title=Kashif's%20Contribution%20Activity" alt="Activity Graph" width="100%" />
     </a>
   </div>
 </details>
 
 <details>
-  <summary><b>🏆 GitHub Trophies & Holopin Badges</b> <i>(click to expand)</i></summary>
+  <summary><b>🏆 Holopin Badges</b> <i>(click to expand)</i></summary>
   <br/>
   <div align="center">
-    <a href="https://github.com/ryo-ma/github-profile-trophy">
-      <img src="https://github-profile-trophy.vercel.app/?username=altkriz&theme=radical&no-frame=true&no-bg=true&margin-w=12&margin-h=12&column=-1&row=1" alt="GitHub Trophies" />
-    </a>
-    <br/><br/>
     <a href="https://holopin.io/@altkriz">
       <img src="https://holopin.me/altkriz" alt="Holopin Badges" width="80%" />
     </a>
